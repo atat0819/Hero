@@ -1,0 +1,36 @@
+*** Using Compiler 'V6.18', folder: 'D:\Keil_v5\Core\ARM\ARMCLANG\Bin'
+Build target 'Hero'
+
+FCARM uses the following Files via command file '.\Auto_FcArm_Cmd.inp':
+..\user\core\Alg\ChassisCalculation\CalculationBase.hpp,
+..\user\core\Alg\ChassisCalculation\OmniCalculation.hpp,
+..\user\core\Alg\ChassisCalculation\StringWheel.hpp,
+..\user\core\Alg\Filter\Filter.hpp,
+..\user\core\BSP\RemoteControl\DT7.hpp,
+..\user\core\BSP\IMU\HI12_imu.hpp,
+..\user\core\BSP\IMU\HI12Base.hpp,
+..\user\core\APP\Heat_Detector\Heat_Control.hpp 
+TO Hero.hex RTE NOPRINT
+custom translating @.\Auto_FcArm_Cmd.inp...
+Custom: D:\Keil_v5\Core\ARM\Bin\FCARM.exe @.\Auto_FcArm_Cmd.inp
+
+FCARM FILE CONVERTER V2.59
+Completed 8 File(s), Ratio 100%
+compiling Hero.hex...
+../RtosTask/can_send_task.cpp(2): warning: In file included from...../RtosTask/remote_task.hpp(13): warning: anonymous non-C-compatible type given name for linkage purposes by typedef declaration; add a tag name here [-Wnon-c-typedef-for-linkage]
+typedef struct
+              ^
+               RemoteData_t
+../RtosTask/remote_task.hpp(15): note: type is not C-compatible due to this default member initializer
+    float vx = 0.0f; // 前后速度，单位 m/s
+               ^~~~
+../RtosTask/remote_task.hpp(20): note: type is given name 'RemoteData_t' for linkage purposes by this typedef declaration
+} RemoteData_t;
+  ^
+1 warning generated.
+compiling can_send_task.cpp...
+linking...
+Program Size: Code=26800 RO-data=928 RW-data=112 ZI-data=40568  
+FromELF: creating hex file...
+"Hero\Hero.axf" - 0 Error(s), 1 Warning(s).
+Build Time Elapsed:  00:00:03
